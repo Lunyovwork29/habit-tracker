@@ -12,8 +12,8 @@ export function Header({ today }: { today: Date }) {
 
   return (
     <div>
-      <h1 className="text-[26px] font-semibold tracking-[-0.01em]">{greeting}, Никита</h1>
-      <p className="mt-1.5 text-sm text-[var(--text-dim)]">{capitalized}</p>
+      <h1 className="text-[28px]">{greeting}, Никита</h1>
+      <p className="mt-1.5 font-['Onest'] text-sm text-[var(--mute)]">{capitalized}</p>
     </div>
   )
 }

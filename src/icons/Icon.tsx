@@ -11,6 +11,10 @@ export type IconName =
   | 'droplet'
   | 'sparkle'
   | 'phoneOff'
+  | 'flame'
+  | 'trophy'
+  | 'trendingUp'
+  | 'percent'
 
 const PATHS: Record<IconName, React.ReactNode> = {
   sun: (
@@ -58,6 +62,27 @@ const PATHS: Record<IconName, React.ReactNode> = {
       <rect x="7" y="2" width="10" height="20" rx="2" />
       <path d="M11 18h2" />
       <path d="M3 3l18 18" />
+    </>
+  ),
+  flame: <path d="M12 2c1 3-3 4-3 8a3 3 0 0 0 6 0c0-1-.5-2-1-2.5 1.5.5 3 2.5 3 5.5a5 5 0 0 1-10 0c0-5 4-6 5-11z" />,
+  trophy: (
+    <>
+      <path d="M7 4h10v5a5 5 0 0 1-10 0V4z" />
+      <path d="M7 5H4a3 3 0 0 0 3 5M17 5h3a3 3 0 0 1-3 5" />
+      <path d="M10 18h4M12 14v4M9 21h6" />
+    </>
+  ),
+  trendingUp: (
+    <>
+      <path d="M3 17l6-6 4 4 7-8" />
+      <path d="M15 6h5v5" />
+    </>
+  ),
+  percent: (
+    <>
+      <path d="M5 19L19 5" />
+      <circle cx="7" cy="7" r="2" />
+      <circle cx="17" cy="17" r="2" />
     </>
   ),
 }
